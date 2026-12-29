@@ -1,6 +1,6 @@
 # Harpocrates
 
-A password manager for Windows that keeps your logins, cards and notes in one encrypted file on your own PC, with no
+A password manager for Windows and Mac that keeps your logins, cards and notes in one encrypted file on your own computer, with no
 account and no Harpocrates server.
 
 **[Website](https://www.harpocrates.co.uk)** · **[Privacy](https://www.harpocrates.co.uk/privacy.html)**
